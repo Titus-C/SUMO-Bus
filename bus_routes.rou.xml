@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-10-27 13:04:06 by Eclipse SUMO netedit Version 1.24.0
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- VTypes -->
+    <vType id="bus" vClass="bus"/>
+    <!-- Routes -->
+    <route id="rbus1" edges="A0B0 B0B1 B1C1 C1C2 C2D2 D2D3">
+        <stop busStop="bs_1" duration="20.00"/>
+        <stop busStop="bs_0" duration="20.00"/>
+        <stop busStop="bs_2" duration="20.00"/>
+        <stop busStop="bs_3" duration="20.00"/>
+        <stop busStop="bs_4" duration="20.00"/>
+        <stop busStop="bs_6" duration="20.00"/>
+    </route>
+    <route id="rbus2" edges="A0A1 A1B1 B1B2 B2C2 C2C3 C3D3">
+        <stop busStop="bs_7" duration="20.00"/>
+        <stop busStop="bs_8" duration="20.00"/>
+        <stop busStop="bs_9" duration="20.00"/>
+        <stop busStop="bs_10" duration="20.00"/>
+        <stop busStop="bs_11" duration="20.00"/>
+        <stop busStop="bs_12" duration="20.00"/>
+    </route>
+    <route id="rbus3" edges="A0A1 A1A2 A2A3 A3B3 B3C3 C3D3 D3D2 D2D1 D1D0 D0C0 C0B0 B0A0" repeat="3" cycleTime="300">
+        <stop busStop="bs_7" duration="20.00"/>
+        <stop busStop="bs_13" duration="20.00"/>
+        <stop busStop="bs_14" duration="20.00"/>
+        <stop busStop="bs_15" duration="20.00"/>
+        <stop busStop="bs_16" duration="20.00"/>
+        <stop busStop="bs_12" duration="20.00"/>
+        <stop busStop="bs_29" duration="20.00"/>
+        <stop busStop="bs_23" duration="20.00"/>
+        <stop busStop="bs_24" duration="20.00"/>
+        <stop busStop="bs_21" duration="20.00"/>
+        <stop busStop="bs_22" duration="20.00"/>
+        <stop busStop="bs_5" duration="20.00"/>
+    </route>
+    <route id="rbus4" edges="A0B0 B0C0 C0D0 D0D1 D1D2 D2D3 D3C3 C3B3 B3A3 A3A2 A2A1 A1A0" repeat="3" cycleTime="300">
+        <stop busStop="bs_1" duration="20.00"/>
+        <stop busStop="bs_17" duration="20.00"/>
+        <stop busStop="bs_18" duration="20.00"/>
+        <stop busStop="bs_19" duration="20.00"/>
+        <stop busStop="bs_20" duration="20.00"/>
+        <stop busStop="bs_6" duration="20.00"/>
+        <stop busStop="bs_25" duration="20.00"/>
+        <stop busStop="bs_27" duration="20.00"/>
+        <stop busStop="bs_26" duration="20.00"/>
+        <stop busStop="bs_28" duration="20.00"/>
+        <stop busStop="bs_31" duration="20.00"/>
+        <stop busStop="bs_32" duration="20.00"/>
+    </route>
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <vehicle id="bus3" type="bus" depart="200" route="rbus3" line="3" />
+    <vehicle id="bus4" type="bus" depart="200" route="rbus4" line="4" />
+    <!-- <personFlow id="AB" begin="0.00" departPos="68.89" end="3600.00" probability="0.2">
+        <personTrip from="A1A0" to="D3C3" arrivalPos="5.00" modes="public"/>
+    </personFlow>
+    <personFlow id="BA" begin="0.00" departPos="68.89" end="3600.00" probability="0.2">
+        <personTrip from="A0A1" to="C3D3" arrivalPos="5.00" modes="public"/>
+    </personFlow> -->
+    <!-- <personFlow id="walkTest" begin="0.00" departPos="0" end="3600.00" probability="0.2">
+        <personTrip from="C0B0" to="A0A1" arrivalPos="5.00" modes="public"/>
+    </personFlow> -->
+    <flow id="bus1" type="bus" begin="200.00" line="1" route="rbus1" end="3600.00" period="200.00"/>
+    <flow id="bus2" type="bus" begin="200.00" line="2" route="rbus2" end="3600.00" period="200.00"/>
+</routes>
